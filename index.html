@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Achadinhos da Mãe | Bebê e Infantil — vitrine</title>
+<meta name="description" content="Achadinhos úteis pra bebê e criança, Shopee + Mercado Livre. Acha o produto pelo número do vídeo e compra direto no anúncio. Links de afiliado.">
+<meta property="og:title" content="Achadinhos da Mãe | Bebê e Infantil">
+<meta property="og:description" content="Acha o produto pelo número do vídeo e compra direto no Mercado Livre.">
+<meta property="og:image" content="img/perfil.jpg">
+<meta name="theme-color" content="#fbf3e7">
+<link rel="icon" href="img/perfil.jpg">
+<style>
+:root{
+  --creme:#fbf3e7; --creme2:#f5e8d5; --cartao:#fffdf8;
+  --terra:#c96f4a; --terra-esc:#a85635;
+  --salvia:#8fa98f; --salvia-esc:#5f7d63;
+  --marrom:#4a3226; --marrom-suave:#7a5f4f; --linha:#ecdcc6;
+  --raio:20px; --sombra:0 2px 6px rgba(74,50,38,.06),0 14px 34px rgba(74,50,38,.10);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--creme);color:var(--marrom);
+  font:16px/1.55 ui-rounded,"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.box{max-width:680px;margin:0 auto;padding:0 18px}
+@media(min-width:900px){.box{max-width:980px}}
+
+/* topo */
+.topo{text-align:center;padding:38px 0 8px;position:relative}
+.topo::before{content:"";position:absolute;inset:0 0 auto;height:230px;
+  background:radial-gradient(420px 200px at 18% 0,rgba(143,169,143,.35),transparent 70%),
+             radial-gradient(420px 200px at 82% 0,rgba(201,111,74,.28),transparent 70%);
+  pointer-events:none}
+.topo>*{position:relative}
+.foto-perfil{width:112px;height:112px;border-radius:50%;object-fit:cover;
+  border:4px solid #fff;box-shadow:var(--sombra)}
+h1{margin:16px 0 4px;font-size:clamp(26px,6vw,36px);line-height:1.15;letter-spacing:-.02em}
+h1 .cor{color:var(--terra)}
+.linha{margin:0;color:var(--marrom-suave);font-size:16.5px}
+.redes{margin:16px 0 0;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.redes a{padding:8px 15px;border-radius:999px;background:var(--cartao);
+  border:1.5px solid var(--linha);font-size:14px;font-weight:700;text-decoration:none}
+.redes a:active,.redes a:hover{border-color:var(--salvia);color:var(--salvia-esc)}
+.aviso{margin:16px auto 0;max-width:520px;padding:10px 16px;border-radius:14px;
+  background:var(--creme2);border:1.5px dashed var(--terra);
+  font-size:14px;font-weight:600;color:var(--terra-esc)}
+
+/* busca */
+.busca{position:sticky;top:10px;z-index:10;margin:24px 0 6px;display:flex;gap:8px;
+  padding:7px;background:var(--cartao);border:1.5px solid var(--linha);
+  border-radius:18px;box-shadow:var(--sombra)}
+.busca label{display:flex;align-items:center;padding-left:10px;font-weight:800;
+  font-size:14px;color:var(--salvia-esc);white-space:nowrap}
+.busca input{flex:1;min-width:0;height:48px;border:0;background:transparent;
+  font:inherit;font-size:17px;font-weight:600;color:var(--marrom);outline:none}
+.busca input::placeholder{color:#b89a85;font-weight:500}
+.resultado{min-height:24px;margin:10px 2px 0;color:var(--marrom-suave);font-size:14.5px}
+
+/* grade de produtos */
+.grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:8px 0 10px}
+@media(min-width:900px){.grade{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
+.card{position:relative;display:flex;flex-direction:column;background:var(--cartao);
+  border:1.5px solid var(--linha);border-radius:var(--raio);overflow:hidden;
+  box-shadow:var(--sombra);scroll-margin-top:110px}
+.card[hidden]{display:none}
+.foto{position:relative;display:block;aspect-ratio:1/1;background:#fff}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:14px}
+.num{position:absolute;z-index:1;top:10px;left:10px;padding:5px 12px;border-radius:11px;
+  background:var(--salvia-esc);color:#fff;font-size:17px;font-weight:800;letter-spacing:.02em;
+  box-shadow:0 4px 12px rgba(95,125,99,.4)}
+.corpo{display:flex;flex-direction:column;gap:4px;padding:12px 14px 14px;flex:1}
+.nome{margin:0;font-size:16.5px;font-weight:800;line-height:1.3}
+.detalhe{margin:0;color:var(--marrom-suave);font-size:13.5px;line-height:1.45}
+.preco{margin:8px 0 0;font-size:21px;font-weight:800;color:var(--terra-esc);letter-spacing:-.01em}
+.preco small{display:block;font-size:12px;font-weight:600;color:var(--marrom-suave)}
+.botao{margin-top:auto;padding-top:12px}
+.botao a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;
+  padding:12px 10px;border-radius:14px;background:var(--terra);color:#fff;
+  font-weight:800;font-size:15.5px;text-decoration:none;text-align:center;
+  box-shadow:0 8px 20px rgba(201,111,74,.35);transition:background .2s,transform .15s}
+.botao a:hover{background:var(--terra-esc)}
+.botao a:active{transform:scale(.98)}
+.botao svg{width:19px;height:19px;flex:none}
+.vazio{grid-column:1/-1;text-align:center;padding:34px 16px;color:var(--marrom-suave);
+  background:var(--cartao);border:1.5px dashed var(--linha);border-radius:var(--raio)}
+.vazio[hidden]{display:none}
+
+/* rodapé */
+.rodape{margin:26px 0 0;padding:26px 0 44px;border-top:1.5px solid var(--linha);
+  text-align:center;color:var(--marrom-suave);font-size:14.5px}
+.rodape .cta{margin:0 0 14px;font-size:18px;font-weight:800;color:var(--marrom)}
+.rodape .cta b{color:var(--terra)}
+.rodape p{margin:6px auto;max-width:560px}
+</style>
+</head>
+<body>
+
+<header class="topo box">
+  <img class="foto-perfil" src="img/perfil.jpg" alt="Achadinhos da Mãe" width="112" height="112">
+  <h1>Achadinhos <span class="cor">da Mãe</span> | Bebê e Infantil</h1>
+  <p class="linha">Achadinhos úteis pra bebê e criança — Shopee + Mercado Livre 🛒</p>
+  <nav class="redes" aria-label="Redes sociais">
+    <a href="https://www.instagram.com/achadinhosdamae.pratica/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.youtube.com/@achadinhosdamae.pratica" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.tiktok.com/@achadinhosdame6" target="_blank" rel="noopener">TikTok</a>
+  </nav>
+  <p class="aviso">Links de afiliado · preço pode mudar, confere no anúncio.<br>
+  Preços abaixo observados em <strong>20/12/2026</strong>.</p>
+</header>
+
+<main class="box">
+  <form class="busca" role="search" onsubmit="return false">
+    <label for="q">Nº ou nome</label>
+    <input id="q" type="search" inputmode="search" autocomplete="off"
+           placeholder="Ex.: 03 ou travas" aria-label="Buscar produto pelo número do vídeo ou pelo nome">
+  </form>
+  <p class="resultado" id="resultado" aria-live="polite"></p>
+
+  <section class="grade" id="grade" aria-label="Produtos da vitrine"></section>
+  <noscript><p class="vazio">Ativa o JavaScript pra ver os produtos da vitrine, ou comenta EU QUERO nos vídeos que mando o link.</p></noscript>
+</main>
+
+<footer class="rodape box">
+  <p class="cta">Comenta <b>EU QUERO</b> nos vídeos que mando o link 💬</p>
+  <p>Supervisão adulta sempre. Antes de comprar, confere no anúncio a idade indicada,
+     o selo do INMETRO quando for brinquedo e o manual do fabricante.</p>
+  <p>Aqui não tem promessa de saúde, desenvolvimento ou segurança absoluta —
+     é achadinho útil, com o link direto pra tu conferir tudo no anúncio.</p>
+  <p>Achadinhos da Mãe | Bebê e Infantil · links de afiliado do Mercado Livre</p>
+</footer>
+
+<script>
+/* ============================================================
+   PRODUTOS DA VITRINE — edita SÓ esta lista pra atualizar a página.
+   Pra adicionar: copia um bloco { ... }, troca número, nome, detalhe,
+   preço, foto (img/NN.jpg) e link. O cartão nasce sozinho na grade,
+   já entra na busca. Pra tirar um produto, apaga o bloco dele.
+   ============================================================ */
+const PRODUTOS = [
+  {
+    numero: "01",
+    nome: "Tapete de água tummy time",
+    detalhe: "Enche de água e os bichinhos se mexem lá dentro, sem molhar o chão. Anúncio indica a partir de 5 meses.",
+    preco: "R$ 25,42",
+    foto: "img/01.jpg",
+    link: "https://meli.la/13MfGWe"
+  },
+  {
+    numero: "02",
+    nome: "Pescaria magnética 3 em 1",
+    detalhe: "Pesca os peixinhos, encaixa as peças e atrás vira lousa. Confere idade e INMETRO no anúncio.",
+    preco: "R$ 57,51",
+    foto: "img/02.jpg",
+    link: "https://meli.la/12P68Va"
+  },
+  {
+    numero: "03",
+    nome: "Kit 6 travas de gaveta",
+    detalhe: "Trava adesiva pra gaveta e armário, sem furar o móvel. Confere a superfície indicada no anúncio.",
+    preco: "R$ 35,81",
+    foto: "img/03.jpg",
+    link: "https://meli.la/1u6F3Ah"
+  },
+  {
+    numero: "04",
+    nome: "Saquinhos organizadores maternidade",
+    detalhe: "Cada troca separada em saquinho, mala da maternidade sem bagunça. Confere o que vem no kit.",
+    preco: "R$ 36,45",
+    foto: "img/04.jpg",
+    link: "https://meli.la/1SfgEGv"
+  },
+  {
+    numero: "05",
+    nome: "Lenço umedecido Cimed 140 un",
+    detalhe: "Sem álcool, pacote grande pra bolsa e pro trocador. Confere a composição no anúncio.",
+    preco: "R$ 17,87",
+    foto: "img/05.jpg",
+    link: "https://meli.la/2bMhcEe"
+  },
+  {
+    numero: "06",
+    nome: "Ventilador de carrinho USB",
+    detalhe: "Prende no carrinho pro passeio no calor. Confere grade, bateria e manual no anúncio.",
+    preco: "R$ 54,34",
+    foto: "img/06.jpg",
+    link: "https://meli.la/1McARRF"
+  }
+];
+
+const grade = document.getElementById("grade");
+const resultado = document.getElementById("resultado");
+const busca = document.getElementById("q");
+
+const carrinho = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M3 3h2l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20 7H6"/></svg>';
+
+function semAcento(s){
+  return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+}
+
+PRODUTOS.forEach(p => {
+  const card = document.createElement("article");
+  card.className = "card";
+  card.id = "produto-" + p.numero;
+  card.dataset.busca = semAcento(p.numero + " " + parseInt(p.numero,10) + " " + p.nome + " " + p.detalhe);
+  card.innerHTML =
+    '<a class="foto" href="' + p.link + '" target="_blank" rel="noopener sponsored">' +
+      '<span class="num">Nº ' + p.numero + '</span>' +
+      '<img src="' + p.foto + '" alt="' + p.nome + '" loading="lazy">' +
+    '</a>' +
+    '<div class="corpo">' +
+      '<h2 class="nome">' + p.nome + '</h2>' +
+      '<p class="detalhe">' + p.detalhe + '</p>' +
+      '<p class="preco">' + p.preco + '<small>observado em 20/12/2026 · confere no anúncio</small></p>' +
+      '<div class="botao"><a href="' + p.link + '" target="_blank" rel="noopener sponsored">' +
+        carrinho + 'Ver no Mercado Livre</a></div>' +
+    '</div>';
+  grade.appendChild(card);
+});
+
+const vazio = document.createElement("p");
+vazio.className = "vazio";
+vazio.hidden = true;
+vazio.textContent = "Não achei esse número/nome na vitrine. Confere o número no vídeo ou comenta EU QUERO que mando o link.";
+grade.appendChild(vazio);
+
+function filtrar(){
+  const termo = semAcento(busca.value.trim());
+  let visiveis = 0;
+  grade.querySelectorAll(".card").forEach(card => {
+    const mostra = !termo || card.dataset.busca.includes(termo);
+    card.hidden = !mostra;
+    if (mostra) visiveis++;
+  });
+  vazio.hidden = visiveis > 0;
+  resultado.textContent = !termo
+    ? PRODUTOS.length + " achadinhos na vitrine — acha pelo número do vídeo."
+    : visiveis === 1 ? "1 achadinho encontrado."
+    : visiveis + " achadinhos encontrados.";
+}
+busca.addEventListener("input", filtrar);
+filtrar();
+</script>
+</body>
+</html>
