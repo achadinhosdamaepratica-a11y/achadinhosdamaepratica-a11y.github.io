@@ -108,7 +108,7 @@ h1 .cor{color:var(--terra)}
     <a href="https://www.tiktok.com/@achadinhosdame6" target="_blank" rel="noopener">TikTok</a>
   </nav>
   <p class="aviso">Links de afiliado · preço pode mudar, confere no anúncio.<br>
-  Preços abaixo observados em <strong>20/12/2026</strong>.</p>
+  Preços abaixo observados em <strong>20 e 21/12/2026</strong>.</p>
 </header>
 
 <main class="box">
@@ -187,6 +187,30 @@ const PRODUTOS = [
     preco: "R$ 54,34",
     foto: "img/06.jpg",
     link: "https://meli.la/1McARRF"
+  },
+  {
+    numero: "07",
+    nome: "Kit 3 fraldinhas ombro e boca",
+    detalhe: "1 de ombro e 2 de boca, acabamento em lese e picueta. Foto ilustrativa: confere cor, tecido e medidas no anúncio.",
+    preco: "R$ 44,90",
+    foto: "img/07.jpg",
+    link: "https://meli.la/19Dwn2u"
+  },
+  {
+    numero: "08",
+    nome: "Lousa mágica LED 30 atividades",
+    detalhe: "Desenha, acende neon, apaga e recomeça, com 3 canetas. Anúncio indica a partir de 3 anos; pilhas AAA não vêm junto. Confere INMETRO no anúncio.",
+    preco: "R$ 57,29",
+    foto: "img/08.jpg",
+    link: "https://meli.la/2Tj1j1t"
+  },
+  {
+    numero: "09",
+    nome: "Mochila maternidade Lolly térmica USB",
+    detalhe: "Mochila térmica com porta USB pro passeio. Confere medidas e se a bateria vem junto no anúncio.",
+    preco: "R$ 132",
+    foto: "img/09.jpg",
+    link: "https://meli.la/2yPrLfq"
   }
 ];
 
@@ -213,7 +237,7 @@ PRODUTOS.forEach(p => {
     '<div class="corpo">' +
       '<h2 class="nome">' + p.nome + '</h2>' +
       '<p class="detalhe">' + p.detalhe + '</p>' +
-      '<p class="preco">' + p.preco + '<small>observado em 20/12/2026 · confere no anúncio</small></p>' +
+      '<p class="preco">' + p.preco + '<small>preço observado · confere no anúncio</small></p>' +
       '<div class="botao"><a href="' + p.link + '" target="_blank" rel="noopener sponsored">' +
         carrinho + 'Ver no Mercado Livre</a></div>' +
     '</div>';
